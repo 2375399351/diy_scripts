@@ -2,10 +2,15 @@
 #!desc = 将 Quantumult X 的 script-echo-response 重写迁移到 Loon：访问 https://ins.av 得到 InsAV 网页界面（含 /api/* 的本地响应）。基于 ddgksf2021 的原脚本，加 Loon 适配层。
 #!author = ddgksf2021 (原作) / Loon 适配
 #!homepage = https://ddgksf2013.top/rewrite/InsAV.WebVip.conf
+#!openurl = https://ins.av
 #!tag = 工具,网站,重写
 #!system = iOS,iPadOS,macOS,tvOS
 #!loon_version = 3.5.1(983)
 #!type = normal
+
+[Rule]
+# 代理指向策略：PROXY = 由你在插件「策略」选项里手动选择（可选 DIRECT / 任意策略组）
+DOMAIN,ins.av,PROXY
 
 [Script]
 # QX 原文: ^https:\/\/ins\.av\/ url script-echo-response https://ddgksf2013.top/scripts/insav.vip.js
@@ -14,4 +19,3 @@ request if ${url} ~= /^https:\/\/ins\.av(\/|$)/i then script("https://raw.github
 
 [Mitm]
 hostname = ins.av
-
