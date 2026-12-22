@@ -13,14 +13,6 @@
 DOMAIN,ins.av,PROXY
 # 视频播放地址（m3u8）走的是 ut.lnh7.com，同样跟随插件策略，否则会掉进主配置 FINAL→Proxy
 DOMAIN-SUFFIX,lnh7.com,PROXY
-# 脚本内部 $task.fetch 用到的接口域名/IP，也跟着插件策略走
-DOMAIN-SUFFIX,nndk68.com,PROXY
-DOMAIN-SUFFIX,yanyunhome.com,PROXY
-IP-CIDR,38.46.10.0/24,PROXY,no-resolve
-IP-CIDR,168.76.70.0/24,PROXY,no-resolve
-IP-CIDR,202.95.22.0/24,PROXY,no-resolve
-IP-CIDR,198.44.248.0/24,PROXY,no-resolve
-IP-CIDR,122.10.20.249/32,PROXY,no-resolve
 
 [Script]
 # QX 原文: ^https:\/\/ins\.av\/ url script-echo-response https://ddgksf2013.top/scripts/insav.vip.js
